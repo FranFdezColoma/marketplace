@@ -1,3 +1,4 @@
+Hola
 # Github Copilot CLI — Plugin Marketplace
 > Colección de plugins para **GitHub Copilot CLI** organizados por área tecnológica. Instala el plugin de tu stack y empieza a trabajar con agentes y skills especializados desde el primer día.
 ## ¿Nuevo en GitHub Copilot CLI?
